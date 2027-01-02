@@ -9,8 +9,12 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=CBA6FF&center=true&vCenter=true&width=700&height=45&lines=B.Tech+CSE+Student;Building+ideas+into+experiences;Exploring+AI+%26+Full-Stack+Development;Code+%E2%80%A2+Creativity+%E2%80%A2+Curiosity" alt="Typing introduction"/>
 
-<a href="https://github.com/Nandeniworks"><img src="https://img.shields.io/badge/GitHub-My_Profile-9B6BCE?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/nandeni-tiwari-7588a136b/"><img src="https://img.shields.io/badge/LinkedIn-Lets_Connect-C7A6F7?style=for-the-badge&logo=linkedin&logoColor=24113D" alt="LinkedIn"/></a>
+<a href="https://github.com/Nandeniworks">
+<img src="https://img.shields.io/badge/GitHub-My_Profile-9B6BCE?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="https://www.linkedin.com/in/nandeni-tiwari-7588a136b/">
+<img src="https://img.shields.io/badge/LinkedIn-Lets_Connect-C7A6F7?style=for-the-badge&logo=linkedin&logoColor=24113D" alt="LinkedIn"/>
+</a>
 
 <img src="https://komarev.com/ghpvc/?username=Nandeniworks&style=for-the-badge&color=8956C7&label=PROFILE+VIEWS" alt="Profile views"/>
 
@@ -35,6 +39,8 @@ I'm still learning, constantly building, and always curious about what I can mak
 <img width="85%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2400&pause=700&color=BFA2FF&center=true&vCenter=true&width=780&height=35&lines=%24+initializing+creative_mode...;%24+loading+ideas+%5B%3D%3D%3D%3D%3D%3D%3D%3D%5D+100%25;%24+status%3A+curious%2C+building%2C+evolving;%24+next+goal%3A+make+something+remarkable" alt="Animated developer console"/>
 
 </div>
+
+---
 
 ## ✧ Currently
 
@@ -116,11 +122,7 @@ AI/ML · UI/UX · Unreal Engine · Creative Development
 <div align="center">
 
 <a href="https://github.com/Nandeniworks">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Nandeniworks&show_icons=true&hide_border=true&bg_color=140B24&title_color=C4A7FF&icon_color=BB86FC&text_color=E9DDFB&rank_icon=github" alt="GitHub stats"/>
-</a>
-
-<a href="https://github.com/Nandeniworks">
-<img height="165" src="https://streak-stats.demolab.com?user=Nandeniworks&hide_border=true&background=140B24&ring=C4A7FF&fire=BB86FC&currStreakLabel=C4A7FF&sideLabels=E9DDFB&dates=9B8BB8&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak"/>
+<img width="70%" src="https://github-readme-stats.vercel.app/api?username=Nandeniworks&show_icons=true&hide_border=true&bg_color=140B24&title_color=C4A7FF&icon_color=BB86FC&text_color=E9DDFB&rank_icon=github" alt="GitHub stats"/>
 </a>
 
 <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Nandeniworks&bg_color=140B24&color=E9DDFB&line=9B5DE5&point=C4A7FF&area=true&hide_border=true" alt="GitHub contribution activity graph"/>
