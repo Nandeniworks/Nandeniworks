@@ -3,8 +3,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=270&color=0:080510,30:1B0B35,65:54218C,100:B98AFF&text=Nandeni%20Tiwari&fontColor=F4E9FF&fontSize=58&fontAlignY=38&desc=CODE%20%E2%80%A2%20CREATE%20%E2%80%A2%20REPEAT&descAlignY=60&descSize=17&animation=fadeIn" alt="Nandeni Tiwari banner"/>
 
-<img src="./assets/Neon Cyber Cat Dance Animation.gif width="220" alt="Dancing purple cyber kitty"/>
-
+<img src="./assets/Neon%20Cyber%20Cat%20Dance%20Animation.gif" width="220" alt="Dancing purple cyber kitty"/>
 
 ### ૮₍ ˶ᵔ ᵕ ᵔ˶ ₎ა welcome to my little corner of the internet
 
